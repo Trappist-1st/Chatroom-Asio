@@ -1,0 +1,4 @@
+D:/A/Clion-Projects/chatroom-asio/cmake-build-debug/CMakeFiles/Server.dir
+D:/A/Clion-Projects/chatroom-asio/cmake-build-debug/CMakeFiles/Client.dir
+D:/A/Clion-Projects/chatroom-asio/cmake-build-debug/CMakeFiles/edit_cache.dir
+D:/A/Clion-Projects/chatroom-asio/cmake-build-debug/CMakeFiles/rebuild_cache.dir

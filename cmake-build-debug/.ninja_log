@@ -1,0 +1,20 @@
+# ninja log v6
+25	4890	7643165548847490	CMakeFiles/Server.dir/chat_server.cpp.obj	46b88044a84162b9
+9	3872	7643165548680866	CMakeFiles/Server.dir/main_server.cpp.obj	2b59412ebdb68771
+224	5935	7643164519535531	CMakeFiles/Server.dir/main_client.cpp.obj	b5b506dc7fd054dd
+282	6688	7643164520115400	CMakeFiles/Server.dir/chat_client.cpp.obj	1bf925ad29a8bb74
+5	1259	7643166095513300	build.ninja	ef56644242ae6cc4
+32	6126	7643166016803899	Server.exe	ead26b6aea692dd7
+25	5539	7643166210910104	CMakeFiles/Client.dir/chat_server.cpp.obj	e0621149df8a5e61
+4	5734	7643166210703417	CMakeFiles/Client.dir/main_client.cpp.obj	e3b1623445b77116
+42	6374	7643166211091953	CMakeFiles/Client.dir/chat_client.cpp.obj	3ead9c4a1856cfa7
+6374	11340	7643166274406246	Client.exe	101016aedf7e515
+25	10551	7643239581519463	CMakeFiles/Server.dir/chat_client.cpp.obj	1bf925ad29a8bb74
+10552	17555	7643239686793934	Server.exe	ead26b6aea692dd7
+9	5272	7643239854963581	CMakeFiles/Client.dir/main_client.cpp.obj	e3b1623445b77116
+233	5998	7643239857206131	CMakeFiles/Client.dir/chat_client.cpp.obj	3ead9c4a1856cfa7
+5998	10644	7643239914859076	Client.exe	101016aedf7e515
+9	4417	7643240731597247	CMakeFiles/Client.dir/main_client.cpp.obj	e3b1623445b77116
+4417	8736	7643240775674494	Client.exe	101016aedf7e515
+9	3926	7649576459913008	CMakeFiles/Client.dir/main_client.cpp.obj	e3b1623445b77116
+3927	8351	7649576499101551	Client.exe	101016aedf7e515
